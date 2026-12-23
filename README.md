@@ -13,7 +13,7 @@ The release is `SLIPMESH_RELEASE` in `versions.env`; the image's tag is that rel
 on a profile runs the same Talos as one on the release's own installer.
 
 ```sh
-talosctl -n <node> upgrade --image ghcr.io/svaroglab/talos-installer/amdgpu:v1.15.0-rc.0-sm.7
+talosctl -n <node> upgrade --image ghcr.io/svaroglab/talos-installer/amdgpu:v1.15.0-sm.1
 ```
 
 ## Builds
